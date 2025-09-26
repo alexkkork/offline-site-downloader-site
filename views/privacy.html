@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy - Offline Site Downloader</title>
+  <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Privacy Policy</h1>
+    <nav>
+      <a href="/">Home</a>
+    </nav>
+  </header>
+  <main class="container">
+    <article class="prose">
+      <h2>Last updated: 2025-09-26</h2>
+      <p>Offline Site Downloader is designed to work entirely on your device. We do not collect, transmit, or sell any personal data.</p>
+      <h3>What the extension does locally</h3>
+      <ul>
+        <li>Reads the current tab only when you click "Save This Site".</li>
+        <li>Downloads page assets directly to your local Downloads folder.</li>
+        <li>Keeps a small local index (title, URL, timestamp, download IDs, folder path) in chrome.storage.local to show your saved list in the popup.</li>
+        <li>Provides buttons to open or reveal your saved files. No cloud services are used.</li>
+      </ul>
+      <h3>Data collection and sharing</h3>
+      <ul>
+        <li>We do not collect or transmit any data to our servers or third parties.</li>
+        <li>We do not use analytics, tracking, or advertising libraries.</li>
+      </ul>
+      <h3>Permissions explained</h3>
+      <ul>
+        <li><code>activeTab</code>, <code>scripting</code>: Used on-demand (after your click) to read the active tab’s URL/title and to run a short script that finds asset URLs and shows a small progress overlay. No persistent content scripts.</li>
+        <li><code>downloads</code>, <code>downloads.open</code>: Used to save files to your Downloads folder and to open/reveal them from the popup, only after your action.</li>
+        <li><code>storage</code>: Used to store the local index of saved entries so the popup can list/open/delete them. You can clear it anytime via "Clear All".</li>
+      </ul>
+      <h3>User controls</h3>
+      <ul>
+        <li>Remove entries using Delete or Clear All in the popup. This removes the local index; files remain in your Downloads for you to manage.</li>
+        <li>You can remove the extension at any time from <code>chrome://extensions</code>.</li>
+      </ul>
+      <h3>Contact</h3>
+      <p>If you have privacy questions or requests, contact the developer via the Chrome Web Store listing.</p>
+    </article>
+  </main>
+  <footer class="container small">
+    <span>&copy; 2025 Offline Site Downloader</span>
+    <a href="/privacy">Privacy</a>
+  </footer>
+</body>
+</html>
+
